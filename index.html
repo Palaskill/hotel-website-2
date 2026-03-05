@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambrose House & Café — Boutique Hotel in Montreal</title>
+    <meta name="description"
+        content="Ambrose House & Café — A charming 19th-century Victorian guesthouse in the heart of Montreal. Experience luxury, history, and French-Asian cuisine.">
+    <meta name="keywords"
+        content="Montreal hotel, boutique hotel, Victorian guesthouse, Ambrose House, bed and breakfast Montreal, downtown Montreal hotel">
+    <link rel="canonical" href="https://www.ambrosehouse.ca">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ambrose House & Café — Boutique Hotel in Montreal">
+    <meta property="og:description"
+        content="A charming 19th-century Victorian guesthouse in the heart of Montreal. Experience luxury, history, and French-Asian cuisine.">
+    <meta property="og:image" content="images/hero-facade.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:locale:alternate" content="fr_CA">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ambrose House & Café — Boutique Hotel in Montreal">
+    <meta name="twitter:description" content="A charming 19th-century Victorian guesthouse in the heart of Montreal.">
+    <meta name="twitter:image" content="images/hero-facade.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Ambrose House & Café",
+        "description": "A charming 19th-century Victorian guesthouse in the heart of Montreal",
+        "url": "https://www.ambrosehouse.ca",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3422 Rue Stanley",
+            "addressLocality": "Montreal",
+            "addressRegion": "QC",
+            "postalCode": "H3A 1R8",
+            "addressCountry": "CA"
+        },
+        "telephone": "+1-514-288-6922",
+        "starRating": {
+            "@type": "Rating",
+            "ratingValue": "4"
+        },
+        "amenityFeature": [
+            {"@type": "LocationFeatureSpecification", "name": "Free WiFi"},
+            {"@type": "LocationFeatureSpecification", "name": "Air Conditioning"},
+            {"@type": "LocationFeatureSpecification", "name": "Continental Breakfast"},
+            {"@type": "LocationFeatureSpecification", "name": "Concierge Service"}
+        ],
+        "hasMap": "https://maps.google.com/?q=3422+Rue+Stanley+Montreal",
+        "image": "images/hero-facade.png"
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">Ambrose</span>
+                <span class="logo-sub">House & Café</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#rooms" data-i18n="nav_rooms">Rooms</a></li>
+                <li><a href="#amenities" data-i18n="nav_amenities">Amenities</a></li>
+                <li><a href="#restaurant" data-i18n="nav_restaurant">Restaurant</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+                <li><a href="#location" data-i18n="nav_location">Location</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span class="lang-active">EN</span>
+                    <span class="lang-separator">/</span>
+                    <span class="lang-inactive">FR</span>
+                </button>
+                <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-nav" data-i18n="nav_book">Book Now</a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════ MOBILE MENU OVERLAY ═══════════════════ -->
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#rooms" data-i18n="nav_rooms">Rooms</a></li>
+                <li><a href="#amenities" data-i18n="nav_amenities">Amenities</a></li>
+                <li><a href="#restaurant" data-i18n="nav_restaurant">Restaurant</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+                <li><a href="#location" data-i18n="nav_location">Location</a></li>
+            </ul>
+            <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank" rel="noopener noreferrer"
+                class="btn btn-mobile-book" data-i18n="nav_book">Book Now</a>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ═══════════════════ HERO ═══════════════════ -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="images/hero-facade.png" alt="Ambrose House — Victorian guesthouse facade in Montreal"
+                    loading="eager">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-tag" data-i18n="hero_tag">Est. 1886 — Montreal, Canada</p>
+                <h1 class="hero-title">
+                    <span class="hero-line" data-i18n="hero_title_1">A Timeless</span>
+                    <span class="hero-line hero-line-accent" data-i18n="hero_title_2">Victorian Retreat</span>
+                </h1>
+                <p class="hero-desc" data-i18n="hero_desc">Where 19th-century elegance meets modern comfort in the heart
+                    of downtown Montreal.</p>
+                <div class="hero-actions">
+                    <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary" data-i18n="hero_book">Reserve Your Stay</a>
+                    <a href="#about" class="btn btn-outline" data-i18n="hero_discover">Discover More</a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <div class="scroll-line"></div>
+                <span data-i18n="hero_scroll">Scroll</span>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ STATS BAR ═══════════════════ -->
+        <section class="stats-bar" id="statsBar">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="138">0</span>
+                        <span class="stat-label" data-i18n="stat_years">Years of Heritage</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="22">0</span>
+                        <span class="stat-label" data-i18n="stat_rooms">Curated Rooms</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="4800">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label" data-i18n="stat_guests">Happy Guests</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="4">0</span>
+                        <span class="stat-suffix">★</span>
+                        <span class="stat-label" data-i18n="stat_rating">Star Rating</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ ABOUT ═══════════════════ -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image reveal">
+                        <img src="images/victorian-detail.png" alt="Victorian architectural detail of Ambrose House"
+                            loading="lazy">
+                        <div class="about-image-accent"></div>
+                    </div>
+                    <div class="about-content reveal">
+                        <span class="section-tag" data-i18n="about_tag">Our Story</span>
+                        <h2 class="section-title" data-i18n="about_title">A Legacy of Elegance Since 1886</h2>
+                        <p class="about-text" data-i18n="about_p1">Nestled in the vibrant heart of downtown Montreal,
+                            Ambrose House is a beautifully preserved 19th-century Victorian residence that has been
+                            welcoming travelers for over a century. Our historic guesthouse blends old-world charm with
+                            contemporary comfort, offering an intimate escape from the ordinary.</p>
+                        <p class="about-text" data-i18n="about_p2">Each corner of our property tells a story — from the
+                            ornate ironwork balconies to the meticulously restored period furnishings. Whether you're
+                            visiting for business or leisure, Ambrose House provides a home away from home, with
+                            personalized service and attention to every detail.</p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                                    <polyline points="9 22 9 12 15 12 15 22" />
+                                </svg>
+                                <span data-i18n="about_f1">Heritage Building</span>
+                            </div>
+                            <div class="about-feature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg>
+                                <span data-i18n="about_f2">Personalized Service</span>
+                            </div>
+                            <div class="about-feature">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M2 12h20" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                                </svg>
+                                <span data-i18n="about_f3">Prime Location</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ ROOMS ═══════════════════ -->
+        <section class="rooms" id="rooms">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag" data-i18n="rooms_tag">Accommodations</span>
+                    <h2 class="section-title" data-i18n="rooms_title">Our Curated Rooms</h2>
+                    <p class="section-subtitle" data-i18n="rooms_subtitle">Each room has been thoughtfully designed to
+                        offer a perfect balance of Victorian charm and modern convenience.</p>
+                </div>
+                <div class="rooms-grid">
+                    <div class="room-card reveal">
+                        <div class="room-image">
+                            <img src="images/room-elegant.png" alt="Classic Victorian room at Ambrose House"
+                                loading="lazy">
+                            <div class="room-badge" data-i18n="room_popular">Most Popular</div>
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-name" data-i18n="room1_name">Classic Victorian</h3>
+                            <p class="room-desc" data-i18n="room1_desc">Spacious room with period furnishings, queen
+                                bed, en-suite bathroom, and city views through tall heritage windows.</p>
+                            <ul class="room-features">
+                                <li data-i18n="room1_f1">Queen Bed</li>
+                                <li data-i18n="room1_f2">En-suite Bath</li>
+                                <li data-i18n="room1_f3">City View</li>
+                                <li data-i18n="room_wifi">Free WiFi</li>
+                            </ul>
+                            <div class="room-footer">
+                                <span class="room-price"><span data-i18n="room_from">From</span> $129<span
+                                        data-i18n="room_night"> / night</span></span>
+                                <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-small" data-i18n="room_book">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="room-card reveal">
+                        <div class="room-image">
+                            <img src="images/room-elegant.png" alt="Economic cozy room at Ambrose House" loading="lazy">
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-name" data-i18n="room2_name">Cozy Economic</h3>
+                            <p class="room-desc" data-i18n="room2_desc">A warm and comfortable retreat with all
+                                essential amenities. Perfect for solo travelers and short stays.</p>
+                            <ul class="room-features">
+                                <li data-i18n="room2_f1">Double Bed</li>
+                                <li data-i18n="room2_f2">Shared Bath</li>
+                                <li data-i18n="room2_f3">Compact</li>
+                                <li data-i18n="room_wifi">Free WiFi</li>
+                            </ul>
+                            <div class="room-footer">
+                                <span class="room-price"><span data-i18n="room_from">From</span> $89<span
+                                        data-i18n="room_night"> / night</span></span>
+                                <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-small" data-i18n="room_book">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="room-card reveal">
+                        <div class="room-image">
+                            <img src="images/room-elegant.png" alt="Family suite at Ambrose House" loading="lazy">
+                        </div>
+                        <div class="room-info">
+                            <h3 class="room-name" data-i18n="room3_name">Family Suite</h3>
+                            <p class="room-desc" data-i18n="room3_desc">Generous space for families, featuring two
+                                bedrooms, a private bathroom, and a cozy sitting area with heritage details.</p>
+                            <ul class="room-features">
+                                <li data-i18n="room3_f1">Two Bedrooms</li>
+                                <li data-i18n="room3_f2">Private Bath</li>
+                                <li data-i18n="room3_f3">Sitting Area</li>
+                                <li data-i18n="room_wifi">Free WiFi</li>
+                            </ul>
+                            <div class="room-footer">
+                                <span class="room-price"><span data-i18n="room_from">From</span> $189<span
+                                        data-i18n="room_night"> / night</span></span>
+                                <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-small" data-i18n="room_book">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ AMENITIES ═══════════════════ -->
+        <section class="amenities" id="amenities">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag" data-i18n="amenities_tag">What We Offer</span>
+                    <h2 class="section-title" data-i18n="amenities_title">Premium Amenities</h2>
+                </div>
+                <div class="amenities-grid">
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M5 12.55a11 11 0 0114.08 0" />
+                                <path d="M1.42 9a16 16 0 0121.16 0" />
+                                <path d="M8.53 16.11a6 6 0 016.95 0" />
+                                <circle cx="12" cy="20" r="1" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity1_title">Free WiFi</h3>
+                        <p data-i18n="amenity1_desc">High-speed internet throughout the property</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M14 14.76V3.5a2.5 2.5 0 00-5 0v11.26a4.5 4.5 0 105 0z" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity2_title">Climate Control</h3>
+                        <p data-i18n="amenity2_desc">Individual air conditioning and heating</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M18 8h1a4 4 0 010 8h-1" />
+                                <path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z" />
+                                <line x1="6" y1="1" x2="6" y2="4" />
+                                <line x1="10" y1="1" x2="10" y2="4" />
+                                <line x1="14" y1="1" x2="14" y2="4" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity3_title">Breakfast</h3>
+                        <p data-i18n="amenity3_desc">Complimentary continental breakfast daily</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="1" y="3" width="15" height="13" rx="2" />
+                                <path d="M16 8l5-3v13l-5-3z" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity4_title">Cable TV</h3>
+                        <p data-i18n="amenity4_desc">Flat-screen TV with international channels</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0110 0v4" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity5_title">Safe & Secure</h3>
+                        <p data-i18n="amenity5_desc">In-room safe and 24/7 security</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity6_title">Concierge</h3>
+                        <p data-i18n="amenity6_desc">Local tips, tours, and daily assistance</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M4 19.5A2.5 2.5 0 016.5 17H20" />
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity7_title">Library</h3>
+                        <p data-i18n="amenity7_desc">Curated reading lounge for guests</p>
+                    </div>
+                    <div class="amenity-card reveal">
+                        <div class="amenity-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="amenity8_title">Laundry</h3>
+                        <p data-i18n="amenity8_desc">Guest laundry service available</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ RESTAURANT ═══════════════════ -->
+        <section class="restaurant" id="restaurant">
+            <div class="restaurant-split">
+                <div class="restaurant-image reveal">
+                    <img src="images/restaurant-cafe.png" alt="Ambrose House restaurant and café interior"
+                        loading="lazy">
+                </div>
+                <div class="restaurant-content reveal">
+                    <span class="section-tag" data-i18n="rest_tag">Dine With Us</span>
+                    <h2 class="section-title" data-i18n="rest_title">Restaurant & Café</h2>
+                    <p class="restaurant-text" data-i18n="rest_p1">Our on-site restaurant brings together the best of
+                        French culinary tradition and Asian flavors, creating a unique fusion dining experience
+                        exclusive to Ambrose House.</p>
+                    <p class="restaurant-text" data-i18n="rest_p2">Start your morning with freshly baked pastries and
+                        artisanal coffee, then return for an evening of refined cuisine paired with carefully selected
+                        wines.</p>
+                    <div class="restaurant-highlights">
+                        <div class="highlight">
+                            <h4 data-i18n="rest_h1_title">Breakfast</h4>
+                            <p data-i18n="rest_h1_desc">7:00 AM — 10:30 AM</p>
+                        </div>
+                        <div class="highlight">
+                            <h4 data-i18n="rest_h2_title">Lunch</h4>
+                            <p data-i18n="rest_h2_desc">11:30 AM — 2:30 PM</p>
+                        </div>
+                        <div class="highlight">
+                            <h4 data-i18n="rest_h3_title">Dinner</h4>
+                            <p data-i18n="rest_h3_desc">5:30 PM — 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ GALLERY ═══════════════════ -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag" data-i18n="gallery_tag">Visual Tour</span>
+                    <h2 class="section-title" data-i18n="gallery_title">Explore Ambrose House</h2>
+                </div>
+            </div>
+            <div class="gallery-scroll">
+                <div class="gallery-track">
+                    <div class="gallery-item reveal">
+                        <img src="images/hero-facade.png" alt="Ambrose House facade" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_1">Historic Facade</div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="images/room-elegant.png" alt="Elegant room interior" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_2">Victorian Room</div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="images/restaurant-cafe.png" alt="Restaurant and café" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_3">Restaurant & Café</div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="images/victorian-detail.png" alt="Architectural details" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_4">Heritage Details</div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="images/montreal-cityscape.png" alt="Montreal cityscape" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_5">Montreal Views</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ LOCATION ═══════════════════ -->
+        <section class="location" id="location">
+            <div class="container">
+                <div class="location-grid">
+                    <div class="location-content reveal">
+                        <span class="section-tag" data-i18n="loc_tag">Find Us</span>
+                        <h2 class="section-title" data-i18n="loc_title">Prime Downtown Location</h2>
+                        <p class="location-text" data-i18n="loc_desc">Located on Rue Stanley, steps from Montreal's
+                            finest attractions, world-class dining, and vibrant arts scene. Our central position makes
+                            exploring the city effortless.</p>
+                        <div class="location-details">
+                            <div class="location-detail">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <div>
+                                    <strong data-i18n="loc_address_label">Address</strong>
+                                    <p>3422 Rue Stanley, Montreal, QC H3A 1R8</p>
+                                </div>
+                            </div>
+                            <div class="location-detail">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                                <div>
+                                    <strong data-i18n="loc_phone_label">Phone</strong>
+                                    <p><a href="tel:+15142886922">+1 (514) 288-6922</a></p>
+                                </div>
+                            </div>
+                            <div class="location-detail">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                <div>
+                                    <strong data-i18n="loc_email_label">Email</strong>
+                                    <p><a href="mailto:info@ambrosehouse.ca">info@ambrosehouse.ca</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nearby-attractions">
+                            <h4 data-i18n="loc_nearby">Nearby Attractions</h4>
+                            <ul>
+                                <li data-i18n="loc_nearby1">McGill University — 3 min walk</li>
+                                <li data-i18n="loc_nearby2">Montreal Museum of Fine Arts — 8 min walk</li>
+                                <li data-i18n="loc_nearby3">Old Montreal — 15 min walk</li>
+                                <li data-i18n="loc_nearby4">Mont-Royal Park — 12 min walk</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="location-map reveal">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2796.3!2d-73.5780!3d45.5020!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc91a4490798127%3A0x1234567890!2s3422+Rue+Stanley%2C+Montr%C3%A9al%2C+QC!5e0!3m2!1sen!2sca!4v1"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="Ambrose House location on Google Maps">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ CTA BANNER ═══════════════════ -->
+        <section class="cta-banner">
+            <div class="cta-bg">
+                <img src="images/montreal-cityscape.png" alt="Montreal at sunset" loading="lazy">
+                <div class="cta-overlay"></div>
+            </div>
+            <div class="cta-content reveal">
+                <h2 data-i18n="cta_title">Begin Your Montreal Story</h2>
+                <p data-i18n="cta_desc">Book your stay at Ambrose House and experience the perfect blend of heritage
+                    charm and modern luxury.</p>
+                <a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary btn-large" data-i18n="cta_book">Reserve Your Room</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">Ambrose</span>
+                        <span class="logo-sub">House & Café</span>
+                    </a>
+                    <p class="footer-tagline" data-i18n="footer_tagline">A timeless Victorian retreat in the heart of
+                        Montreal.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg></a>
+                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                            </svg></a>
+                        <a href="#" aria-label="TripAdvisor"><svg width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <circle cx="6.5" cy="13.5" r="2.5" />
+                                <circle cx="17.5" cy="13.5" r="2.5" />
+                                <path
+                                    d="M12 2C6.48 2 2 5.58 2 10c0 2.34 1.16 4.44 3 5.93V20l3.27-1.8A11.16 11.16 0 0012 19c5.52 0 10-3.58 10-8s-4.48-7-10-9z"
+                                    opacity="0.3" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4 data-i18n="footer_explore">Explore</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="nav_about">About</a></li>
+                        <li><a href="#rooms" data-i18n="nav_rooms">Rooms</a></li>
+                        <li><a href="#restaurant" data-i18n="nav_restaurant">Restaurant</a></li>
+                        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 data-i18n="footer_info">Information</h4>
+                    <ul>
+                        <li><a href="#amenities" data-i18n="nav_amenities">Amenities</a></li>
+                        <li><a href="#location" data-i18n="nav_location">Location</a></li>
+                        <li><a href="https://hotels.cloudbeds.com/reservation/53t09Q" target="_blank"
+                                data-i18n="footer_book">Book a Room</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-i18n="footer_contact">Contact</h4>
+                    <p>3422 Rue Stanley<br>Montreal, QC H3A 1R8</p>
+                    <p><a href="tel:+15142886922">+1 (514) 288-6922</a></p>
+                    <p><a href="mailto:info@ambrosehouse.ca">info@ambrosehouse.ca</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ambrose House & Café. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
